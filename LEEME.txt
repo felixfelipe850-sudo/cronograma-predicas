@@ -1,1 +1,1 @@
-Versión 3.2. Subir todos los archivos a GitHub. Firebase permanece sin cambios. Para renovar el icono de una instalación anterior, conservar respaldo y quitar solo el acceso instalado, luego instalar de nuevo. No borrar datos del navegador.
+Versión 3.3. Subir los archivos a GitHub Pages. Vista: paletas, contraste, ampliación y adaptación. Los ajustes de lectura se guardan en cada navegador. Firebase sin cambios.
