@@ -4,4 +4,4 @@ Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requie
 
 Icono del encabezado: 64 px en PC y 48 px en móvil, igual que 3.7.
 
-3.9: Diseño > Encabezado de la aplicación. Ajustes locales independientes de los documentos.
+4.0: Diseño > Encabezado de la aplicación. Ajustes locales independientes de los documentos.
