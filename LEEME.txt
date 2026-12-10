@@ -1,1 +1,4 @@
-Versión 3.3. Subir los archivos a GitHub Pages. Vista: paletas, contraste, ampliación y adaptación. Los ajustes de lectura se guardan en cada navegador. Firebase sin cambios.
+Cronograma de Prédicas 3.5 | Félix Apps
+Renovación visual propia. Conserva Firebase y los datos publicados.
+Sube los archivos a GitHub Pages. Conserva tu respaldo.
+El icono aportado por el usuario y Firebase son elementos preexistentes; verifica sus derechos de uso cuando corresponda.
