@@ -1,7 +1,12 @@
-Cronograma de Prédicas 3.8.1 | Félix Apps
+Cronograma de Prédicas 4.1.1 | Félix Apps
+Fecha: número del día del mes en tablas, PDF y Word, como en 4.0. Día: nombre automático. Excel y CSV conservan la fecha completa original.
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
 
 Icono del encabezado: 64 px en PC y 48 px en móvil, igual que 3.7.
 
-4.0: Diseño > Encabezado de la aplicación. Ajustes locales independientes de los documentos.
+4.1: Diseño > Encabezado de la aplicación. Ajustes locales independientes de los documentos.
+
+Día de semana calculado automáticamente; no cambia el esquema de Firebase.
+
+4.1.2: FECHA numérica y DÍA independiente en todos los formatos.
