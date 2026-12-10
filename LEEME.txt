@@ -1,3 +1,5 @@
-Cronograma de Prédicas 3.7 | Félix Apps
+Cronograma de Prédicas 3.8.1 | Félix Apps
 Vista inicial: Tablas. La vista elegida se conserva localmente en cada navegador.
 Sube todos los archivos a GitHub Pages. Conserva tu respaldo. Firebase no requiere cambios.
+
+Icono del encabezado: 64 px en PC y 48 px en móvil, igual que 3.7.
