@@ -12,3 +12,5 @@ Día de semana calculado automáticamente; no cambia el esquema de Firebase.
 4.2: FECHA numérica y DÍA independiente en todos los formatos.
 
 4.2.1: encabezado de tarjetas muestra solo el mes.
+
+Versión 4.3: seis columnas visibles y exportadas; cargos internos conservados.
