@@ -9,4 +9,4 @@ Icono del encabezado: 64 px en PC y 48 px en móvil, igual que 3.7.
 
 Día de semana calculado automáticamente; no cambia el esquema de Firebase.
 
-4.1.2: FECHA numérica y DÍA independiente en todos los formatos.
+4.2: FECHA numérica y DÍA independiente en todos los formatos.
